@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en-IN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AgentDesk | Market monitoring and portfolio alerts</title>
+<meta name="description" content="AgentDesk is software for monitoring Indian markets, reviewing portfolios and receiving price alerts.">
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f6f8f5;color:#102f30;font:17px/1.6 system-ui,sans-serif}header,main,footer{width:min(1120px,90%);margin:auto}header,nav,footer,.row{display:flex;align-items:center;justify-content:space-between;gap:22px;flex-wrap:wrap}header,footer{padding:25px 0}a{color:inherit;text-underline-offset:4px}nav a{text-decoration:none}nav a:hover{text-decoration:underline}.brand{font-size:24px;letter-spacing:-1px;font-weight:750;display:flex;align-items:center;gap:10px}nav,footer{font-size:15px}section{padding:64px 0;border-top:1px solid #d2dfda}.hero,.grid{display:grid;gap:4%;grid-template-columns:1.1fr 1fr;align-items:center}.hero{padding:85px 0}h1,h2,h3,p{margin:0 0 16px}h1,h2,h3{line-height:1.1;letter-spacing:-.045em}h1{font-size:clamp(44px,5.1vw,73px);margin:16px 0 24px}h2{font-size:36px}h3{font-size:23px}p{color:#486162;max-width:60ch}small{font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.13em;color:#076957}.panel{background:#0d3537;color:white;padding:7%;border-radius:24px;box-shadow:0 20px 40px #143d3820}.panel small{color:#95ebcd}.chart{width:100%;display:block;margin:18px 0}.notice{background:#ffffff12;border-radius:14px;padding:16px;font-size:15px}.notice b{color:#a2f5cd}.grid{grid-template-columns:repeat(3,1fr);align-items:start}.grid h3{margin-top:14px}.button{display:inline-block;margin-top:12px;padding:12px 22px;border-radius:9px;background:#096955;color:white;text-decoration:none;font-weight:600}.button:hover{background:#104143}details{border-top:1px solid #d2dfda;padding:18px 0}summary{cursor:pointer;font-weight:650}details p{margin:12px 0;max-width:85ch}footer{border-top:1px solid #d2dfda}
+@media(max-width:760px){.grid,.hero{grid-template-columns:1fr;gap:28px}section,.hero{padding:40px 0}header,nav{gap:12px}nav{font-size:14px}.panel{padding:20px}}
+</style>
+</head>
+<body>
+<header><div class="brand"><svg width="36" height="36" viewBox="0 0 36 36" aria-hidden="true"><rect width="36" height="36" rx="10" fill="#096955"/><path d="M7 26 17 9l6 10m-9 7 9-7 6 7" fill="none" stroke="#acffd9" stroke-width="3" stroke-linejoin="round"/></svg>AgentDesk</div>
+<nav><a href="#features">Features</a><a href="#alerts">WhatsApp alerts</a><a href="#contact">Contact</a></nav></header>
+<main>
+<section class="hero"><div><small>Indian markets &nbsp; / &nbsp; Portfolio tools</small>
+<h1>Follow the market on your terms.</h1>
+<p>AgentDesk helps you monitor stocks, review your holdings and get a notification when a price reaches a level you choose.</p>
+<a class="button" href="#alerts">Explore alerts ↓</a></div>
+<div class="panel"><div class="row"><strong>Price monitor</strong><small>Example</small></div>
+<svg class="chart" viewBox="0 0 400 170" role="img" aria-label="Illustrative price line crossing a user-defined threshold">
+<defs><linearGradient id="shade" x2="0" y2="1"><stop stop-color="#76efbe" stop-opacity=".38"/><stop offset="1" stop-color="#76efbe" stop-opacity="0"/></linearGradient></defs>
+<path stroke="#ffffff22" d="M0 10H400M0 100H400M0 145H400"/>
+<path stroke="#bfe1d4" stroke-dasharray="5 6" d="M0 55H400"/>
+<text x="0" y="43" fill="#cbf2e3" font-size="13">₹1,250 threshold</text>
+<path fill="none" id="line" d="M0 136 23 123 37 130 64 93 84 107 116 82 127 90 148 80 177 112 198 102 212 111 251 74 270 86 294 66 311 74 335 43 348 49 387 17"/>
+<use href="#line" fill="none" stroke="#7ff4c6" stroke-width="4" stroke-linejoin="round"/>
+<path fill="url(#shade)" d="M0 136 23 123 37 130 64 93 84 107 116 82 127 90 148 80 177 112 198 102 212 111 251 74 270 86 294 66 311 74 335 43 348 49 387 17V170H0Z"/>
+<circle cx="326" cy="55" r="7" fill="#aaffda" stroke="#0d3537" stroke-width="3"/></svg>
+<div class="notice"><b>Price alert</b><br>Your watchlist stock crossed ₹1,250.</div></div></section>
+<section class="grid" id="features">
+<div><small>01 / Monitor</small><h3>Watchlists</h3><p>Track the Indian stocks you follow and compare price movements in one place.</p></div>
+<div><small>02 / Review</small><h3>Portfolio overview</h3><p>See how changes in market prices affect individual holdings and your portfolio.</p></div>
+<div><small>03 / Notify</small><h3>Custom alerts</h3><p>Choose the price levels that matter to you and check the details when a threshold is crossed.</p></div></section>
+<section id="alerts"><h2>WhatsApp notifications</h2><p>Where available, you can opt in to receive AgentDesk alerts on WhatsApp. Message frequency depends on your settings and market activity. You can turn off WhatsApp notifications in AgentDesk.</p><p>Messages may arrive late. Verify prices with your broker before making a decision.</p></section>
+<section id="contact"><h2>Contact AgentDesk</h2><p>For general questions or feedback, <a href="https://github.com/avipasupuleti09/agentdesk/issues/new">open a support request on GitHub</a>. Requests are public and require a GitHub account. Please keep phone numbers, account details and financial information private.</p></section>
+<details id="privacy"><summary>Privacy policy</summary><p>This information site has no forms, advertising or analytics scripts. GitHub Pages hosts the site and may log visitor IP addresses. See the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub privacy statement</a>.</p><p>WhatsApp alerts are configured separately in AgentDesk. Delivery involves sharing the destination number and alert content with WhatsApp. Review the <a href="https://www.whatsapp.com/legal/privacy-policy">WhatsApp privacy policy</a> before enabling alerts. For privacy questions, use the contact link above without sharing personal details.</p></details>
+<details id="terms"><summary>Terms of use</summary><p>This site describes AgentDesk software. Its examples are illustrative. Market information may be delayed or incomplete. Nothing on this page constitutes an investment recommendation. You are responsible for your decisions. Use the support channel only for relevant questions and feedback.</p></details>
+</main><footer><strong>AgentDesk · India</strong><a href="#">Back to top ↑</a></footer>
+</body></html>
